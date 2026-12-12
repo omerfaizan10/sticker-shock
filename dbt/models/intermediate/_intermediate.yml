@@ -1,0 +1,96 @@
+version: 2
+
+models:
+  - name: int_mrf_files_current
+    description: Latest parsed MRF version per hospital.
+    columns:
+      - name: hospital_id
+        data_tests: [unique, not_null]
+
+  - name: int_records_current
+    description: Retained records of each hospital's current file.
+
+  - name: int_csv_cells
+    description: CSV records exploded to one row per non-blank cell.
+    columns:
+      - name: column_key
+        data_tests: [not_null]
+
+  - name: int_record_codes
+    description: Code and code-type pairs per retained record.
+    columns:
+      - name: code_position
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 1
+                max_value: 50
+
+  - name: int_csv_rate_lines
+    description: CSV records reshaped to one line per payer and plan (wide files unpivoted).
+  - name: int_json_rate_lines
+    description: JSON items flattened to one line per standard charge and payer.
+
+  - name: int_rate_lines
+    description: CSV and JSON rate lines in one shape.
+    columns:
+      - name: rate_line_id
+        data_tests: [unique, not_null]
+
+  - name: int_rate_lines_scoped
+    description: Rate lines attached to a CMS shoppable service through their codes.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [rate_line_id, service_id]
+    columns:
+      - name: service_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_services')
+                field: service_id
+
+  - name: int_payers
+    description: Payer name to payer family mapping.
+    columns:
+      - name: payer_name
+        data_tests: [unique, not_null]
+
+  - name: int_rate_lines_validated
+    description: >
+      Typed rate lines with one boolean per data-quality rule. Blocking rules
+      quarantine a line; warnings are counted but the line can still reach the mart.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [rate_line_id, service_id]
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "is_clean = (blocking_issue_count = 0)"
+    columns:
+      - name: negotiated_dollar
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                strictly: true
+              config:
+                where: "is_clean and negotiated_dollar is not null"
+
+  - name: int_rate_line_issues
+    description: One row per failed rule per rate line.
+    columns:
+      - name: severity
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [blocking, warning]
+
+  - name: int_file_compliance_checks
+    description: Header-level compliance checks per current MRF.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [file_id, check_name]

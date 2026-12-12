@@ -1,0 +1,22 @@
+snapshots:
+  - name: snap_mrf_file_versions
+    relation: ref('int_mrf_files_current')
+    description: >
+      SCD2 history of which MRF version each hospital publishes. A new row opens
+      whenever the file content (sha256) or its declared last_updated_on changes.
+    config:
+      unique_key: hospital_id
+      strategy: check
+      check_cols: [sha256, last_updated_on, template_version]
+      hard_deletes: ignore
+
+  - name: snap_negotiated_rates
+    relation: ref('int_rate_history_source')
+    description: >
+      SCD2 price history for clean negotiated rates. A rate that changes between
+      file versions closes its old row; a rate that disappears is invalidated.
+    config:
+      unique_key: rate_key
+      strategy: check
+      check_cols: [rate_min, rate_max, line_count]
+      hard_deletes: invalidate

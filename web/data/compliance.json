@@ -1,0 +1,3215 @@
+[
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "bayonne_uh",
+"hospital_name": "Bayonne University Hospital",
+"file_id": "d66ffce32a25c757",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "bellevue",
+"hospital_name": "Bellevue Hospital",
+"file_id": "5b63c5857c6a0a1e",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "bergen_new_bridge",
+"hospital_name": "Bergen New Bridge Medical Center",
+"file_id": "2113a0ab59a11a26",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "last_updated_on_iso_8601",
+"passed": false
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "bronxcare_concourse",
+"hospital_name": "BronxCare Hospital Center (Concourse)",
+"file_id": "fbf68e397c1f61bc",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"file_id": "e49fab1aca644435",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "clara_maass",
+"hospital_name": "Clara Maass Medical Center",
+"file_id": "e709fccdc370361d",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "englewood_hospital",
+"hospital_name": "Englewood Hospital",
+"file_id": "855db45f3b2ae90d",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "hoboken_uh",
+"hospital_name": "Hoboken University Hospital",
+"file_id": "a0d532d865794ff9",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "holy_name",
+"hospital_name": "Holy Name Medical Center",
+"file_id": "4515e30f987ea6b4",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "hss_main",
+"hospital_name": "Hospital for Special Surgery",
+"file_id": "2c42ca265805733b",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "last_updated_on_not_in_future",
+"passed": false
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "humc_hackensack",
+"hospital_name": "Hackensack University Medical Center",
+"file_id": "fb86bc064d846252",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"file_id": "37ff52a6ab88d456",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"file_id": "0c8031d82a6c65e1",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "maimonides",
+"hospital_name": "Maimonides Medical Center",
+"file_id": "96651ddc18a05288",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "no_malformed_rows",
+"passed": false
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"file_id": "8b054fcf88db6a88",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "last_updated_on_iso_8601",
+"passed": false
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"file_id": "f2a02672c1f93216",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"file_id": "4b621a2e612fdb5f",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "nyp_hospital",
+"hospital_name": "NewYork-Presbyterian Hospital",
+"file_id": "d02b571c775e9228",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"file_id": "0b77a0a891c9a8cf",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "last_updated_on_iso_8601",
+"passed": false
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"file_id": "2d30dbae6e1e53c3",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "last_updated_on_not_in_future",
+"passed": false
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "palisades_mc",
+"hospital_name": "Palisades Medical Center",
+"file_id": "bcb81f02a302da37",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "rumc_staten_island",
+"hospital_name": "Richmond University Medical Center",
+"file_id": "77cdc9976bd2faaf",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "cms_file_naming_convention",
+"passed": false
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"file_id": "e3c0f6715424b4d4",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "st_josephs_paterson",
+"hospital_name": "St. Joseph's University Medical Center",
+"file_id": "27659b0d71fb67e4",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "trinitas_elizabeth",
+"hospital_name": "Trinitas Regional Medical Center",
+"file_id": "35c1cea15320537e",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "last_updated_on_iso_8601",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "uh_newark",
+"hospital_name": "University Hospital (Newark)",
+"file_id": "4a29d32e4b487888",
+"check_name": "updated_within_12_months",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "attestation_true",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "attester_name_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "cms_file_naming_convention",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "cms_template_layout",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "hospital_address_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "hospital_name_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "last_updated_on_iso_8601",
+"passed": false
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "last_updated_on_not_in_future",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "last_updated_on_valid_date",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "license_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "location_name_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "no_duplicate_headers",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "no_malformed_rows",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "template_version_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "template_version_v3",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "type_2_npi_present",
+"passed": true
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"file_id": "9f0a0e454f7e9c65",
+"check_name": "updated_within_12_months",
+"passed": true
+}
+]

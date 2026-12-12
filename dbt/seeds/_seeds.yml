@@ -1,0 +1,29 @@
+version: 2
+
+seeds:
+  - name: shoppable_services
+    description: >
+      The 70 CMS-specified shoppable services from the CY 2020 OPPS/ASC final rule
+      (84 FR 65524, Table 3). cms_description is verbatim; short_label is my own
+      plain-language label. Code ranges in the rule (for example "81000 or 81001")
+      are one row per code sharing a service_id.
+    columns:
+      - name: code
+        data_tests: [unique, not_null]
+      - name: code_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [CPT, MS-DRG]
+  - name: hospitals
+    description: The hospitals I chose to ingest, keyed to their cms-hpt.txt location-name.
+    columns:
+      - name: hospital_id
+        data_tests: [unique, not_null]
+  - name: cms_valid_values
+    description: Enumerations from the CMS HPT data dictionary v3.0.
+  - name: payer_families
+    description: Regex rules (case-insensitive, first match by priority) that group payer names.
+    columns:
+      - name: priority
+        data_tests: [unique, not_null]

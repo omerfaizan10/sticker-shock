@@ -1,0 +1,562 @@
+[
+{
+"service_id": 1,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90832",
+"cms_description": "Psychotherapy, 30 min",
+"short_label": "Psychotherapy 30 min"
+},
+{
+"service_id": 2,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90834",
+"cms_description": "Psychotherapy, 45 min",
+"short_label": "Psychotherapy 45 min"
+},
+{
+"service_id": 3,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90837",
+"cms_description": "Psychotherapy, 60 min",
+"short_label": "Psychotherapy 60 min"
+},
+{
+"service_id": 4,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90846",
+"cms_description": "Family psychotherapy, not including patient, 50 min",
+"short_label": "Family psychotherapy without patient"
+},
+{
+"service_id": 5,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90847",
+"cms_description": "Family psychotherapy, including patient, 50 min",
+"short_label": "Family psychotherapy with patient"
+},
+{
+"service_id": 6,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "90853",
+"cms_description": "Group psychotherapy",
+"short_label": "Group psychotherapy"
+},
+{
+"service_id": 7,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99203",
+"cms_description": "New patient office or other outpatient visit, typically 30 min",
+"short_label": "New patient visit 30 min"
+},
+{
+"service_id": 8,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99204",
+"cms_description": "New patient office of other outpatient visit, typically 45 min",
+"short_label": "New patient visit 45 min"
+},
+{
+"service_id": 9,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99205",
+"cms_description": "New patient office of other outpatient visit, typically 60 min",
+"short_label": "New patient visit 60 min"
+},
+{
+"service_id": 10,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99243",
+"cms_description": "Patient office consultation, typically 40 min",
+"short_label": "Office consultation 40 min"
+},
+{
+"service_id": 11,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99244",
+"cms_description": "Patient office consultation, typically 60 min",
+"short_label": "Office consultation 60 min"
+},
+{
+"service_id": 12,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99385",
+"cms_description": "Initial new patient preventive medicine evaluation (18-39 years)",
+"short_label": "Preventive visit 18 to 39"
+},
+{
+"service_id": 13,
+"category": "Evaluation and management",
+"code_type": "CPT",
+"codes": "99386",
+"cms_description": "Initial new patient preventive medicine evaluation (40-64 years)",
+"short_label": "Preventive visit 40 to 64"
+},
+{
+"service_id": 14,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80048",
+"cms_description": "Basic metabolic panel",
+"short_label": "Basic metabolic panel"
+},
+{
+"service_id": 15,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80053",
+"cms_description": "Blood test, comprehensive group of blood chemicals",
+"short_label": "Comprehensive metabolic panel"
+},
+{
+"service_id": 16,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80055",
+"cms_description": "Obstetric blood test panel",
+"short_label": "Obstetric panel"
+},
+{
+"service_id": 17,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80061",
+"cms_description": "Blood test, lipids (cholesterol and triglycerides)",
+"short_label": "Lipid panel"
+},
+{
+"service_id": 18,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80069",
+"cms_description": "Kidney function panel test",
+"short_label": "Renal function panel"
+},
+{
+"service_id": 19,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "80076",
+"cms_description": "Liver function blood test panel",
+"short_label": "Hepatic function panel"
+},
+{
+"service_id": 20,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "81000, 81001",
+"cms_description": "Manual urinalysis test with examination using microscope",
+"short_label": "Urinalysis with microscopy"
+},
+{
+"service_id": 21,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "81002, 81003",
+"cms_description": "Automated urinalysis test",
+"short_label": "Urinalysis without microscopy"
+},
+{
+"service_id": 22,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "84153, 84154",
+"cms_description": "PSA (prostate specific antigen)",
+"short_label": "PSA"
+},
+{
+"service_id": 23,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "84443",
+"cms_description": "Blood test, thyroid stimulating hormone (TSH)",
+"short_label": "TSH"
+},
+{
+"service_id": 24,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "85025",
+"cms_description": "Complete blood cell count, with differential white blood cells, automated",
+"short_label": "CBC with differential"
+},
+{
+"service_id": 25,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "85027",
+"cms_description": "Complete blood count, automated",
+"short_label": "CBC"
+},
+{
+"service_id": 26,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "85610",
+"cms_description": "Blood test, clotting time",
+"short_label": "Prothrombin time"
+},
+{
+"service_id": 27,
+"category": "Laboratory and pathology",
+"code_type": "CPT",
+"codes": "85730",
+"cms_description": "Coagulation assessment blood test",
+"short_label": "PTT"
+},
+{
+"service_id": 28,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "70450",
+"cms_description": "CT scan, head or brain, without contrast",
+"short_label": "CT head without contrast"
+},
+{
+"service_id": 29,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "70553",
+"cms_description": "MRI scan of brain before and after contrast",
+"short_label": "MRI brain with and without contrast"
+},
+{
+"service_id": 30,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "72110",
+"cms_description": "X-Ray, lower back, minimum four views",
+"short_label": "X-ray lower back 4+ views"
+},
+{
+"service_id": 31,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "72148",
+"cms_description": "MRI scan of lower spinal canal",
+"short_label": "MRI lumbar spine"
+},
+{
+"service_id": 32,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "72193",
+"cms_description": "CT scan, pelvis, with contrast",
+"short_label": "CT pelvis with contrast"
+},
+{
+"service_id": 33,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "73721",
+"cms_description": "MRI scan of leg joint",
+"short_label": "MRI knee or other leg joint"
+},
+{
+"service_id": 34,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "74177",
+"cms_description": "CT scan of abdomen and pelvis with contrast",
+"short_label": "CT abdomen and pelvis with contrast"
+},
+{
+"service_id": 35,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "76700",
+"cms_description": "Ultrasound of abdomen",
+"short_label": "Abdominal ultrasound"
+},
+{
+"service_id": 36,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "76805",
+"cms_description": "Abdominal ultrasound of pregnant uterus (greater or equal to 14 weeks 0 days) single or first fetus",
+"short_label": "Obstetric ultrasound"
+},
+{
+"service_id": 37,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "76830",
+"cms_description": "Ultrasound pelvis through vagina",
+"short_label": "Transvaginal ultrasound"
+},
+{
+"service_id": 38,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "77065",
+"cms_description": "Mammography of one breast",
+"short_label": "Diagnostic mammogram one breast"
+},
+{
+"service_id": 39,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "77066",
+"cms_description": "Mammography of both breasts",
+"short_label": "Diagnostic mammogram both breasts"
+},
+{
+"service_id": 40,
+"category": "Radiology",
+"code_type": "CPT",
+"codes": "77067",
+"cms_description": "Mammography, screening, bilateral",
+"short_label": "Screening mammogram"
+},
+{
+"service_id": 41,
+"category": "Medicine and surgery",
+"code_type": "MS-DRG",
+"codes": "216",
+"cms_description": "Cardiac valve and other major cardiothoracic procedures with cardiac catheterization with major complications or comorbidities",
+"short_label": "Cardiac valve procedure with cath and MCC"
+},
+{
+"service_id": 42,
+"category": "Medicine and surgery",
+"code_type": "MS-DRG",
+"codes": "460",
+"cms_description": "Spinal fusion except cervical without major comorbid conditions or complications (MCC)",
+"short_label": "Spinal fusion except cervical without MCC"
+},
+{
+"service_id": 43,
+"category": "Medicine and surgery",
+"code_type": "MS-DRG",
+"codes": "470",
+"cms_description": "Major joint replacement or reattachment of lower extremity without major comorbid conditions or complications (MCC)",
+"short_label": "Hip or knee replacement without MCC"
+},
+{
+"service_id": 44,
+"category": "Medicine and surgery",
+"code_type": "MS-DRG",
+"codes": "473",
+"cms_description": "Cervical spinal fusion without comorbid conditions (CC) or major comorbid conditions or complications (MCC)",
+"short_label": "Cervical spinal fusion without CC or MCC"
+},
+{
+"service_id": 45,
+"category": "Medicine and surgery",
+"code_type": "MS-DRG",
+"codes": "743",
+"cms_description": "Uterine and adnexa procedures for non-malignancy without comorbid conditions (CC) or major comorbid conditions or complications (MCC)",
+"short_label": "Uterine procedure non-malignant without CC or MCC"
+},
+{
+"service_id": 46,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "19120",
+"cms_description": "Removal of 1 or more breast growth, open procedure",
+"short_label": "Breast lesion excision"
+},
+{
+"service_id": 47,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "29826",
+"cms_description": "Shaving of shoulder bone using an endoscope",
+"short_label": "Shoulder arthroscopy decompression"
+},
+{
+"service_id": 48,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "29881",
+"cms_description": "Removal of one knee cartilage using an endoscope",
+"short_label": "Knee arthroscopy meniscectomy"
+},
+{
+"service_id": 49,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "42820",
+"cms_description": "Removal of tonsils and adenoid glands patient younger than age 12",
+"short_label": "Tonsillectomy and adenoidectomy under 12"
+},
+{
+"service_id": 50,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "43235",
+"cms_description": "Diagnostic examination of esophagus, stomach, and/or upper small bowel using an endoscope",
+"short_label": "Upper GI endoscopy"
+},
+{
+"service_id": 51,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "43239",
+"cms_description": "Biopsy of the esophagus, stomach, and/or upper small bowel using an endoscope",
+"short_label": "Upper GI endoscopy with biopsy"
+},
+{
+"service_id": 52,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "45378",
+"cms_description": "Diagnostic examination of large bowel using an endoscope",
+"short_label": "Diagnostic colonoscopy"
+},
+{
+"service_id": 53,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "45380",
+"cms_description": "Biopsy of large bowel using an endoscope",
+"short_label": "Colonoscopy with biopsy"
+},
+{
+"service_id": 54,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "45385",
+"cms_description": "Removal of polyps or growths of large bowel using an endoscope",
+"short_label": "Colonoscopy with polyp removal"
+},
+{
+"service_id": 55,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "45391",
+"cms_description": "Ultrasound examination of lower large bowel using an endoscope",
+"short_label": "Colonoscopy with endoscopic ultrasound"
+},
+{
+"service_id": 56,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "47562",
+"cms_description": "Removal of gallbladder using an endoscope",
+"short_label": "Laparoscopic gallbladder removal"
+},
+{
+"service_id": 57,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "49505",
+"cms_description": "Repair of groin hernia patient age 5 years or older",
+"short_label": "Inguinal hernia repair"
+},
+{
+"service_id": 58,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "55700",
+"cms_description": "Biopsy of prostate gland",
+"short_label": "Prostate biopsy"
+},
+{
+"service_id": 59,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "55866",
+"cms_description": "Surgical removal of prostate and surrounding lymph nodes using an endoscope",
+"short_label": "Laparoscopic prostatectomy"
+},
+{
+"service_id": 60,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "59400",
+"cms_description": "Routine obstetric care for vaginal delivery, including pre-and post-delivery care",
+"short_label": "Vaginal delivery global care"
+},
+{
+"service_id": 61,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "59510",
+"cms_description": "Routine obstetric care for cesarean delivery, including pre-and post-delivery care",
+"short_label": "Cesarean delivery global care"
+},
+{
+"service_id": 62,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "59610",
+"cms_description": "Routine obstetric care for vaginal delivery after prior cesarean delivery including pre-and post-delivery care",
+"short_label": "VBAC global care"
+},
+{
+"service_id": 63,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "62322, 62323",
+"cms_description": "Injection of substance into spinal canal of lower back or sacrum using imaging guidance",
+"short_label": "Lumbar epidural injection"
+},
+{
+"service_id": 64,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "64483",
+"cms_description": "Injections of anesthetic and/or steroid drug into lower or sacral spine nerve root using imaging guidance",
+"short_label": "Lumbar nerve root injection"
+},
+{
+"service_id": 65,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "66821",
+"cms_description": "Removal of recurring cataract in lens capsule using laser",
+"short_label": "YAG laser capsulotomy"
+},
+{
+"service_id": 66,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "66984",
+"cms_description": "Removal of cataract with insertion of lens",
+"short_label": "Cataract surgery with lens"
+},
+{
+"service_id": 67,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "93000",
+"cms_description": "Electrocardiogram, routine, with interpretation and report",
+"short_label": "Routine ECG"
+},
+{
+"service_id": 68,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "93452",
+"cms_description": "Insertion of catheter into left heart for diagnosis",
+"short_label": "Left heart catheterization"
+},
+{
+"service_id": 69,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "95810",
+"cms_description": "Sleep study",
+"short_label": "Sleep study"
+},
+{
+"service_id": 70,
+"category": "Medicine and surgery",
+"code_type": "CPT",
+"codes": "97110",
+"cms_description": "Physical therapy, therapeutic exercise",
+"short_label": "Physical therapy exercise"
+}
+]

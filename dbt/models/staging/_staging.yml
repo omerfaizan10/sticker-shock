@@ -1,0 +1,76 @@
+version: 2
+
+models:
+  - name: stg_hpt__discovery_txt
+    description: cms-hpt.txt entries, one per listed hospital location.
+    columns:
+      - name: domain
+        data_tests: [not_null]
+      - name: mrf_url
+        description: Direct MRF link as published. Null when the txt was missing or unreadable.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_match_regex:
+              arguments:
+                regex: "^https?://"
+              config:
+                where: "mrf_url is not null"
+
+  - name: stg_hpt__downloads
+    description: Download attempt per selected hospital.
+    columns:
+      - name: hospital_id
+        data_tests: [unique, not_null]
+      - name: sha256
+        data_tests:
+          - dbt_expectations.expect_column_value_lengths_to_equal:
+              arguments:
+                value: 64
+              config:
+                where: "is_downloaded"
+
+  - name: stg_hpt__mrf_files
+    description: Typed header fields of each landed MRF version.
+    columns:
+      - name: file_id
+        data_tests: [unique, not_null]
+      - name: layout
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [cms_csv_tall, cms_csv_wide, cms_json, non_cms_csv]
+              config:
+                where: "parse_status = 'parsed'"
+      - name: records_malformed
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+    data_tests:
+      - dbt_expectations.expect_column_pair_values_A_to_be_greater_than_B:
+          arguments:
+            column_A: records_total
+            column_B: records_retained
+            or_equal: true
+
+  - name: stg_hpt__mrf_records
+    description: Retained bronze records, untyped.
+
+  - name: stg_hpt__hospital_geo
+    description: Census geocoder output per hospital plus the Newark reference point.
+    columns:
+      - name: lat
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 40.0
+                max_value: 41.6
+              config:
+                where: "lat is not null"
+      - name: lon
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: -75.5
+                max_value: -73.0
+              config:
+                where: "lon is not null"

@@ -1,0 +1,98 @@
+[
+{
+"hospital_id": "cbmc_livingston",
+"hospital_name": "Cooperman Barnabas Medical Center",
+"issue_code": "conflicting_rates_same_plan",
+"severity": "blocking",
+"rate_lines_affected": 4,
+"services_affected": 1
+},
+{
+"hospital_id": "jcmc_jersey_city",
+"hospital_name": "Jersey City Medical Center",
+"issue_code": "conflicting_rates_same_plan",
+"severity": "blocking",
+"rate_lines_affected": 4,
+"services_affected": 1
+},
+{
+"hospital_id": "lenox_hill",
+"hospital_name": "Lenox Hill Hospital",
+"issue_code": "nonstandard_field_name",
+"severity": "warning",
+"rate_lines_affected": 4815,
+"services_affected": 69
+},
+{
+"hospital_id": "montefiore_mc",
+"hospital_name": "Montefiore Medical Center",
+"issue_code": "dollar_outside_file_minmax",
+"severity": "warning",
+"rate_lines_affected": 308,
+"services_affected": 13
+},
+{
+"hospital_id": "morristown_mc",
+"hospital_name": "Morristown Medical Center",
+"issue_code": "drg_type_ambiguous",
+"severity": "blocking",
+"rate_lines_affected": 72,
+"services_affected": 5
+},
+{
+"hospital_id": "nbimc_newark",
+"hospital_name": "Newark Beth Israel Medical Center",
+"issue_code": "conflicting_rates_same_plan",
+"severity": "blocking",
+"rate_lines_affected": 46,
+"services_affected": 20
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"issue_code": "methodology_invalid",
+"severity": "blocking",
+"rate_lines_affected": 644,
+"services_affected": 60
+},
+{
+"hospital_id": "nyu_tisch",
+"hospital_name": "NYU Langone Tisch Hospital",
+"issue_code": "payer_rate_missing",
+"severity": "blocking",
+"rate_lines_affected": 2112,
+"services_affected": 60
+},
+{
+"hospital_id": "overlook_mc",
+"hospital_name": "Overlook Medical Center",
+"issue_code": "drg_type_ambiguous",
+"severity": "blocking",
+"rate_lines_affected": 66,
+"services_affected": 5
+},
+{
+"hospital_id": "siuh_staten_island",
+"hospital_name": "Staten Island University Hospital",
+"issue_code": "nonstandard_field_name",
+"severity": "warning",
+"rate_lines_affected": 4817,
+"services_affected": 69
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"issue_code": "methodology_invalid",
+"severity": "blocking",
+"rate_lines_affected": 61,
+"services_affected": 8
+},
+{
+"hospital_id": "valley_hospital",
+"hospital_name": "The Valley Hospital",
+"issue_code": "payer_rate_missing",
+"severity": "blocking",
+"rate_lines_affected": 62,
+"services_affected": 8
+}
+]

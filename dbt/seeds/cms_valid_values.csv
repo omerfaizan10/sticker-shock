@@ -1,0 +1,30 @@
+domain,value,source
+code_type,CPT,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,NDC,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,HCPCS,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,RC,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,ICD,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,MS-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,R-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,S-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,APS-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,AP-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,APR-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,APC,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,LOCAL,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,EAPG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,HIPPS,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,CDT,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,CDM,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,TRIS-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,CMG,CMS HPT data dictionary v3.0 (CSV README) code types
+code_type,MS-LTC-DRG,CMS HPT data dictionary v3.0 (CSV README) code types
+setting,INPATIENT,CMS HPT data dictionary v3.0 setting
+setting,OUTPATIENT,CMS HPT data dictionary v3.0 setting
+setting,BOTH,CMS HPT data dictionary v3.0 setting
+methodology,CASE RATE,CMS HPT data dictionary v3.0 standard charge methodology
+methodology,FEE SCHEDULE,CMS HPT data dictionary v3.0 standard charge methodology
+methodology,PERCENT OF TOTAL BILLED CHARGES,CMS HPT data dictionary v3.0 standard charge methodology
+methodology,PER DIEM,CMS HPT data dictionary v3.0 standard charge methodology
+methodology,OTHER,CMS HPT data dictionary v3.0 standard charge methodology

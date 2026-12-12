@@ -1,0 +1,219 @@
+version: 2
+
+models:
+  - name: dim_hospitals
+    description: Selected hospitals with discovery, download, file and location facts.
+    columns:
+      - name: hospital_id
+        data_tests: [unique, not_null]
+      - name: state
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [NJ, NY]
+      - name: miles_from_newark
+        description: Great-circle miles from Newark City Hall to the geocoded hospital address.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                max_value: 80
+              config:
+                where: "miles_from_newark is not null"
+
+  - name: dim_services
+    description: The 70 CMS-specified shoppable services.
+    columns:
+      - name: service_id
+        data_tests: [unique, not_null]
+    data_tests:
+      - dbt_expectations.expect_table_row_count_to_equal:
+          arguments:
+            value: 70
+
+  - name: dim_payers
+    description: Payer name to payer family.
+    columns:
+      - name: payer_name
+        data_tests: [unique, not_null]
+
+  - name: fct_negotiated_rates
+    description: >
+      Clean payer-specific negotiated dollar rates for CMS shoppable services, one row
+      per rate line and service, from each hospital's current MRF. Only lines that
+      passed every blocking rule are here.
+    semantic_model:
+      enabled: true
+    agg_time_dimension: mrf_last_updated_on
+    columns:
+      - name: rate_line_id
+        entity:
+          type: primary
+          name: rate_line
+        data_tests: [not_null]
+      - name: hospital_id
+        entity:
+          type: foreign
+          name: hospital
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_hospitals')
+                field: hospital_id
+      - name: service_id
+        entity:
+          type: foreign
+          name: service
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_services')
+                field: service_id
+      - name: mrf_last_updated_on
+        granularity: day
+        dimension:
+          type: time
+      - name: setting
+        dimension:
+          type: categorical
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [inpatient, outpatient, both]
+      - name: payer_family
+        dimension:
+          type: categorical
+      - name: methodology
+        dimension:
+          type: categorical
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [case rate, fee schedule, percent of total billed charges, per diem, other]
+      - name: negotiated_dollar
+        data_tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                strictly: true
+      - name: payer_name
+        data_tests: [not_null]
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [rate_line_id, service_id]
+    metrics:
+      - name: negotiated_rate_count
+        label: Negotiated rate count
+        description: Number of clean payer-specific negotiated rates.
+        type: simple
+        agg: count
+        expr: rate_line_id
+      - name: median_negotiated_rate
+        label: Median negotiated rate (USD)
+        type: simple
+        agg: median
+        expr: negotiated_dollar
+      - name: min_negotiated_rate
+        label: Lowest negotiated rate (USD)
+        type: simple
+        agg: min
+        expr: negotiated_dollar
+      - name: max_negotiated_rate
+        label: Highest negotiated rate (USD)
+        type: simple
+        agg: max
+        expr: negotiated_dollar
+
+  - name: mart_hospital_service_prices
+    description: Negotiated-rate spread per hospital, service and setting.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [hospital_id, service_id, setting]
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "min_negotiated <= median_negotiated and median_negotiated <= max_negotiated"
+
+  - name: mart_payer_service_prices
+    description: Median clean negotiated rate per hospital, service, setting and payer family.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [hospital_id, service_id, setting, payer_family]
+
+  - name: mart_service_spread
+    description: Cross-hospital spread of each hospital's median rate per service.
+    columns:
+      - name: service_id
+        data_tests: [unique, not_null]
+      - name: high_to_low_ratio
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 1
+              config:
+                where: "high_to_low_ratio is not null"
+
+  - name: mart_dq_hospital_scorecard
+    description: Per-hospital reconciliation from discovery to mart.
+    columns:
+      - name: hospital_id
+        data_tests: [unique, not_null]
+      - name: pipeline_outcome
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [not_retrievable, not_parseable, no_usable_rates, in_mart]
+      - name: pct_records_parsed_clean
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                max_value: 100
+              config:
+                where: "pct_records_parsed_clean is not null"
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "rate_lines_in_scope = rate_lines_clean + rate_lines_quarantined"
+
+  - name: mart_dq_issue_summary
+    description: Rate-line issue counts per hospital, issue and severity.
+
+  - name: mart_file_compliance_checks
+    description: Header-level compliance check results per hospital file.
+
+  - name: time_spine_daily
+    description: Daily date spine for the semantic layer.
+    time_spine:
+      standard_granularity_column: date_day
+    columns:
+      - name: date_day
+        granularity: day
+        data_tests: [unique, not_null]
+
+exposures:
+  - name: sticker_shock_web
+    label: Sticker Shock price comparison site
+    type: application
+    maturity: medium
+    url: http://localhost:3107
+    description: >
+      Next.js site (web/) that compares negotiated rates for a procedure across
+      hospitals and payers, and shows the data-quality reconciliation. Reads JSON
+      exported from these marts by `make export`.
+    depends_on:
+      - ref('mart_hospital_service_prices')
+      - ref('mart_payer_service_prices')
+      - ref('mart_service_spread')
+      - ref('mart_dq_hospital_scorecard')
+      - ref('mart_dq_issue_summary')
+      - ref('mart_file_compliance_checks')
+      - ref('dim_hospitals')
+      - ref('dim_services')
+    owner:
+      name: Sticker Shock maintainer

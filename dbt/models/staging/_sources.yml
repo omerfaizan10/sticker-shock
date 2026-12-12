@@ -1,0 +1,94 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: >
+      Landing zone written by the Python ingest (src/stickershock). Hospital payloads
+      are kept as published: CSV rows as {header: cell} documents, JSON items as-is.
+      DuckDB stores them as JSON, Snowflake as VARIANT.
+    schema: bronze
+    config:
+      freshness:
+        warn_after: {count: 35, period: day}
+        error_after: {count: 100, period: day}
+    tables:
+      - name: discovery_txt
+        description: One row per entry in each domain's cms-hpt.txt (or one row per domain when the txt could not be read).
+        config:
+          loaded_at_field: fetched_at
+        columns:
+          - name: domain
+            data_tests: [not_null]
+          - name: http_status
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: [200, 301, 302, 403, 404, 410, 500, 502, 503, 504, 522]
+                  config:
+                    severity: warn
+
+      - name: download_log
+        description: One row per download attempt of a selected hospital's MRF, successful or not.
+        config:
+          loaded_at_field: started_at
+        columns:
+          - name: hospital_id
+            data_tests: [not_null, unique]
+          - name: status
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: [ok, cached, http_error, network_error, not_in_txt, skipped_too_large,
+                             skipped_disk_budget, empty_body, html_instead_of_mrf]
+
+      - name: mrf_files
+        description: One row per landed MRF version with header metadata and full-file row accounting.
+        config:
+          loaded_at_field: landed_at
+        columns:
+          - name: file_id
+            data_tests: [not_null, unique]
+          - name: hospital_id
+            data_tests: [not_null]
+          - name: parse_status
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: [parsed, failed]
+          - name: records_total
+            data_tests:
+              - dbt_expectations.expect_column_values_to_be_between:
+                  arguments:
+                    min_value: 0
+
+      - name: mrf_records
+        description: Retained records (those carrying a CMS shoppable-service code) from every landed MRF version.
+        config:
+          loaded_at_field: landed_at
+        columns:
+          - name: file_id
+            data_tests:
+              - not_null
+              - relationships:
+                  arguments:
+                    to: source('bronze', 'mrf_files')
+                    field: file_id
+          - name: record_type
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: [csv_row, json_item, json_modifier]
+        data_tests:
+          - dbt_utils.unique_combination_of_columns:
+              arguments:
+                combination_of_columns: [file_id, record_type, record_index]
+
+      - name: hospital_geo
+        description: Census geocoder results for the address each hospital publishes in its MRF header.
+        config:
+          loaded_at_field: geocoded_at
+          freshness:
+            warn_after: {count: 120, period: day}
+        columns:
+          - name: hospital_id
+            data_tests: [not_null, unique]

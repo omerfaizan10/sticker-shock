@@ -1,0 +1,75 @@
+service_id,category,code_type,code,cms_description,short_label
+1,Evaluation and management,CPT,90832,"Psychotherapy, 30 min",Psychotherapy 30 min
+2,Evaluation and management,CPT,90834,"Psychotherapy, 45 min",Psychotherapy 45 min
+3,Evaluation and management,CPT,90837,"Psychotherapy, 60 min",Psychotherapy 60 min
+4,Evaluation and management,CPT,90846,"Family psychotherapy, not including patient, 50 min",Family psychotherapy without patient
+5,Evaluation and management,CPT,90847,"Family psychotherapy, including patient, 50 min",Family psychotherapy with patient
+6,Evaluation and management,CPT,90853,Group psychotherapy,Group psychotherapy
+7,Evaluation and management,CPT,99203,"New patient office or other outpatient visit, typically 30 min",New patient visit 30 min
+8,Evaluation and management,CPT,99204,"New patient office of other outpatient visit, typically 45 min",New patient visit 45 min
+9,Evaluation and management,CPT,99205,"New patient office of other outpatient visit, typically 60 min",New patient visit 60 min
+10,Evaluation and management,CPT,99243,"Patient office consultation, typically 40 min",Office consultation 40 min
+11,Evaluation and management,CPT,99244,"Patient office consultation, typically 60 min",Office consultation 60 min
+12,Evaluation and management,CPT,99385,Initial new patient preventive medicine evaluation (18-39 years),Preventive visit 18 to 39
+13,Evaluation and management,CPT,99386,Initial new patient preventive medicine evaluation (40-64 years),Preventive visit 40 to 64
+14,Laboratory and pathology,CPT,80048,Basic metabolic panel,Basic metabolic panel
+15,Laboratory and pathology,CPT,80053,"Blood test, comprehensive group of blood chemicals",Comprehensive metabolic panel
+16,Laboratory and pathology,CPT,80055,Obstetric blood test panel,Obstetric panel
+17,Laboratory and pathology,CPT,80061,"Blood test, lipids (cholesterol and triglycerides)",Lipid panel
+18,Laboratory and pathology,CPT,80069,Kidney function panel test,Renal function panel
+19,Laboratory and pathology,CPT,80076,Liver function blood test panel,Hepatic function panel
+20,Laboratory and pathology,CPT,81000,Manual urinalysis test with examination using microscope,Urinalysis with microscopy
+20,Laboratory and pathology,CPT,81001,Manual urinalysis test with examination using microscope,Urinalysis with microscopy
+21,Laboratory and pathology,CPT,81002,Automated urinalysis test,Urinalysis without microscopy
+21,Laboratory and pathology,CPT,81003,Automated urinalysis test,Urinalysis without microscopy
+22,Laboratory and pathology,CPT,84153,PSA (prostate specific antigen),PSA
+22,Laboratory and pathology,CPT,84154,PSA (prostate specific antigen),PSA
+23,Laboratory and pathology,CPT,84443,"Blood test, thyroid stimulating hormone (TSH)",TSH
+24,Laboratory and pathology,CPT,85025,"Complete blood cell count, with differential white blood cells, automated",CBC with differential
+25,Laboratory and pathology,CPT,85027,"Complete blood count, automated",CBC
+26,Laboratory and pathology,CPT,85610,"Blood test, clotting time",Prothrombin time
+27,Laboratory and pathology,CPT,85730,Coagulation assessment blood test,PTT
+28,Radiology,CPT,70450,"CT scan, head or brain, without contrast",CT head without contrast
+29,Radiology,CPT,70553,MRI scan of brain before and after contrast,MRI brain with and without contrast
+30,Radiology,CPT,72110,"X-Ray, lower back, minimum four views",X-ray lower back 4+ views
+31,Radiology,CPT,72148,MRI scan of lower spinal canal,MRI lumbar spine
+32,Radiology,CPT,72193,"CT scan, pelvis, with contrast",CT pelvis with contrast
+33,Radiology,CPT,73721,MRI scan of leg joint,MRI knee or other leg joint
+34,Radiology,CPT,74177,CT scan of abdomen and pelvis with contrast,CT abdomen and pelvis with contrast
+35,Radiology,CPT,76700,Ultrasound of abdomen,Abdominal ultrasound
+36,Radiology,CPT,76805,"Abdominal ultrasound of pregnant uterus (greater or equal to 14 weeks 0 days) single or first fetus",Obstetric ultrasound
+37,Radiology,CPT,76830,Ultrasound pelvis through vagina,Transvaginal ultrasound
+38,Radiology,CPT,77065,Mammography of one breast,Diagnostic mammogram one breast
+39,Radiology,CPT,77066,Mammography of both breasts,Diagnostic mammogram both breasts
+40,Radiology,CPT,77067,"Mammography, screening, bilateral",Screening mammogram
+41,Medicine and surgery,MS-DRG,216,Cardiac valve and other major cardiothoracic procedures with cardiac catheterization with major complications or comorbidities,Cardiac valve procedure with cath and MCC
+42,Medicine and surgery,MS-DRG,460,Spinal fusion except cervical without major comorbid conditions or complications (MCC),Spinal fusion except cervical without MCC
+43,Medicine and surgery,MS-DRG,470,Major joint replacement or reattachment of lower extremity without major comorbid conditions or complications (MCC),Hip or knee replacement without MCC
+44,Medicine and surgery,MS-DRG,473,Cervical spinal fusion without comorbid conditions (CC) or major comorbid conditions or complications (MCC),Cervical spinal fusion without CC or MCC
+45,Medicine and surgery,MS-DRG,743,Uterine and adnexa procedures for non-malignancy without comorbid conditions (CC) or major comorbid conditions or complications (MCC),Uterine procedure non-malignant without CC or MCC
+46,Medicine and surgery,CPT,19120,"Removal of 1 or more breast growth, open procedure",Breast lesion excision
+47,Medicine and surgery,CPT,29826,Shaving of shoulder bone using an endoscope,Shoulder arthroscopy decompression
+48,Medicine and surgery,CPT,29881,Removal of one knee cartilage using an endoscope,Knee arthroscopy meniscectomy
+49,Medicine and surgery,CPT,42820,Removal of tonsils and adenoid glands patient younger than age 12,Tonsillectomy and adenoidectomy under 12
+50,Medicine and surgery,CPT,43235,"Diagnostic examination of esophagus, stomach, and/or upper small bowel using an endoscope",Upper GI endoscopy
+51,Medicine and surgery,CPT,43239,"Biopsy of the esophagus, stomach, and/or upper small bowel using an endoscope",Upper GI endoscopy with biopsy
+52,Medicine and surgery,CPT,45378,Diagnostic examination of large bowel using an endoscope,Diagnostic colonoscopy
+53,Medicine and surgery,CPT,45380,Biopsy of large bowel using an endoscope,Colonoscopy with biopsy
+54,Medicine and surgery,CPT,45385,Removal of polyps or growths of large bowel using an endoscope,Colonoscopy with polyp removal
+55,Medicine and surgery,CPT,45391,Ultrasound examination of lower large bowel using an endoscope,Colonoscopy with endoscopic ultrasound
+56,Medicine and surgery,CPT,47562,Removal of gallbladder using an endoscope,Laparoscopic gallbladder removal
+57,Medicine and surgery,CPT,49505,Repair of groin hernia patient age 5 years or older,Inguinal hernia repair
+58,Medicine and surgery,CPT,55700,Biopsy of prostate gland,Prostate biopsy
+59,Medicine and surgery,CPT,55866,Surgical removal of prostate and surrounding lymph nodes using an endoscope,Laparoscopic prostatectomy
+60,Medicine and surgery,CPT,59400,"Routine obstetric care for vaginal delivery, including pre-and post-delivery care",Vaginal delivery global care
+61,Medicine and surgery,CPT,59510,"Routine obstetric care for cesarean delivery, including pre-and post-delivery care",Cesarean delivery global care
+62,Medicine and surgery,CPT,59610,Routine obstetric care for vaginal delivery after prior cesarean delivery including pre-and post-delivery care,VBAC global care
+63,Medicine and surgery,CPT,62322,Injection of substance into spinal canal of lower back or sacrum using imaging guidance,Lumbar epidural injection
+63,Medicine and surgery,CPT,62323,Injection of substance into spinal canal of lower back or sacrum using imaging guidance,Lumbar epidural injection
+64,Medicine and surgery,CPT,64483,Injections of anesthetic and/or steroid drug into lower or sacral spine nerve root using imaging guidance,Lumbar nerve root injection
+65,Medicine and surgery,CPT,66821,Removal of recurring cataract in lens capsule using laser,YAG laser capsulotomy
+66,Medicine and surgery,CPT,66984,Removal of cataract with insertion of lens,Cataract surgery with lens
+67,Medicine and surgery,CPT,93000,"Electrocardiogram, routine, with interpretation and report",Routine ECG
+68,Medicine and surgery,CPT,93452,Insertion of catheter into left heart for diagnosis,Left heart catheterization
+69,Medicine and surgery,CPT,95810,Sleep study,Sleep study
+70,Medicine and surgery,CPT,97110,"Physical therapy, therapeutic exercise",Physical therapy exercise

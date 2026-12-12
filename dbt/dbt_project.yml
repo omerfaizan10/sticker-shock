@@ -1,0 +1,57 @@
+name: sticker_shock
+version: "1.0.0"
+config-version: 2
+profile: sticker_shock
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+analysis-paths: ["analyses"]
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # Newark City Hall is geocoded by the ingest step and used for distances.
+  reference_point_id: "__newark_city_hall__"
+  # Rates further than this factor outside the file's own de-identified min/max
+  # are flagged (not dropped): rounding differences are common.
+  minmax_tolerance: 0.01
+  # A negotiated dollar amount above this is treated as implausible for the
+  # outpatient CPT services in scope (inpatient DRGs are exempt).
+  max_plausible_outpatient_rate: 250000
+
+models:
+  sticker_shock:
+    +persist_docs:
+      relation: true
+      columns: true
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  sticker_shock:
+    +schema: reference
+    shoppable_services:
+      +column_types:
+        service_id: integer
+        code: varchar
+    payer_families:
+      +column_types:
+        priority: integer
+
+snapshots:
+  sticker_shock:
+    +schema: snapshots
+
+data_tests:
+  sticker_shock:
+    +store_failures: true
+    +schema: test_failures

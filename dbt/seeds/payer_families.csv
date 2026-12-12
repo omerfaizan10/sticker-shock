@@ -1,0 +1,39 @@
+priority,pattern,payer_family,market_hint
+11,aetna better health,Aetna Better Health (Medicaid),medicaid_managed_care
+12,wellcare|well care,WellCare,medicare_advantage
+13,fidelis,Fidelis Care,medicaid_managed_care
+14,healthfirst,Healthfirst,medicaid_managed_care
+15,metroplus|metro plus,MetroPlus,medicaid_managed_care
+16,amerigroup,Amerigroup,medicaid_managed_care
+17,affinity|molina,Molina / Affinity,medicaid_managed_care
+18,healthplus|health plus,Anthem / Empire BCBS,medicaid_managed_care
+19,workers? ?comp| wc |no fault|pip [(]|auto ins,Workers comp and auto,workers_comp_auto
+20,aetna|first health,Aetna,commercial
+21,cigna,Cigna,commercial
+22,^united|united ?health|united community|untd hlth|americhoice|uhc|optum|oxford|umr|surest|golden rule,UnitedHealthcare,commercial
+23,horizon,Horizon BCBS NJ,commercial
+24,empire|anthem|elevance|wellpoint,Anthem / Empire BCBS,commercial
+25,emblem|ghi|^hip( |$)|hip health|connecticare,EmblemHealth,commercial
+26,amerihealth,AmeriHealth,commercial
+27,humana,Humana,commercial
+28,qualcare,QualCare,commercial
+29,magna,MagnaCare,commercial
+30,multiplan|phcs,MultiPlan,commercial
+31,1199,1199SEIU Benefit Funds,commercial
+32,tricare|champva|veterans|vaccn|va community|us family health plan,TRICARE / VA,government
+33,clover,Clover Health,medicare_advantage
+34,devoted,Devoted Health,medicare_advantage
+35,oscar,Oscar,commercial
+36,mvp,MVP Health Care,commercial
+37,ambetter,Ambetter,commercial
+38,highmark|independence b|bcbs|blue cross|blue shield|bluecross,Other Blue Cross Blue Shield,commercial
+39,meritain,Meritain Health,commercial
+40,32bj,32BJ Health Fund,commercial
+41,nj direct|shbp|sehbp,NJ State Health Benefits,commercial
+42,chn|consumer health network,Consumer Health Network,commercial
+43,northwell direct,Northwell Direct,commercial
+44,wtc health,WTC Health Program,government
+45,longevity,Longevity Health Plan,medicare_advantage
+46,medicaid|nj familycare|familycare,Medicaid (fee for service),medicaid
+47,medicare,Medicare (traditional),medicare
+90,self ?pay|cash|uninsured,Self pay,self_pay

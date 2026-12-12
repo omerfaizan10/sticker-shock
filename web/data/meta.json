@@ -1,0 +1,33 @@
+{
+ "exported_at": "2026-12-11T20:37:38.910699+00:00",
+ "totals": {
+  "hospitals_selected": 28,
+  "hospitals_in_mart": 27,
+  "hospitals_not_retrievable": 1,
+  "hospitals_not_parseable": 0,
+  "bytes_downloaded": 20614749111,
+  "records_read": 39379119,
+  "records_malformed": 67,
+  "records_retained": 238056,
+  "rate_lines_in_scope": 307864,
+  "rate_lines_quarantined": 2366,
+  "rate_lines_in_mart": 253764,
+  "rate_lines_clean_without_dollar": 51734,
+  "rate_lines_with_warnings": 9940
+ },
+ "tests": {
+  "generated_at": "2026-12-11T20:37:30.502534Z",
+  "dbt_version": "1.12.8",
+  "tests_total": 90,
+  "tests_by_status": {
+   "pass": 90
+  },
+  "non_passing_tests": [],
+  "nodes_by_type": {
+   "seed": 4,
+   "model": 29,
+   "snapshot": 2,
+   "exposure": 1
+  }
+ }
+}

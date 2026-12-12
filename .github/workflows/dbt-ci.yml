@@ -1,0 +1,41 @@
+name: dbt build (DuckDB)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ingest package and dbt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dbt,dev]"
+
+      - name: Python tests (parsers against CMS example files)
+        run: pytest -q
+
+      - name: Load the committed real-data sample into DuckDB
+        run: |
+          mkdir -p data
+          python -c "from pathlib import Path; from stickershock.warehouse import load_duckdb; load_duckdb(Path('data/ci.duckdb'), Path('ci/fixtures/bronze'))"
+
+      - name: dbt deps
+        working-directory: dbt
+        run: dbt deps --profiles-dir .
+
+      - name: dbt build
+        working-directory: dbt
+        env:
+          DBT_TARGET: ci
+        run: dbt build --profiles-dir .

@@ -1,0 +1,1 @@
+select * from STICKER_SHOCK.intermediate.int_rate_history_source
