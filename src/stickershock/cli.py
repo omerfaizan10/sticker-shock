@@ -17,6 +17,7 @@ def main(argv: list[str] | None = None) -> None:
     sub.add_parser("geocode", help="geocode hospital addresses with the US Census geocoder")
     sub.add_parser("load-duckdb", help="(re)load bronze NDJSON into data/warehouse.duckdb")
     sub.add_parser("report", help="export marts to web/data and write reports/data_quality_report.md")
+    sub.add_parser("web-export", help="write the per-service, lineage, quarantine and parity files for the web UI")
     sub.add_parser("load-snowflake", help="PUT bronze NDJSON to a Snowflake stage and COPY INTO raw tables")
     args = p.parse_args(argv)
 
@@ -38,6 +39,9 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "report":
         from . import report
         report.run()
+    elif args.cmd == "web-export":
+        from . import web_export
+        web_export.run()
     elif args.cmd == "load-snowflake":
         from . import snowflake_load
         snowflake_load.run()

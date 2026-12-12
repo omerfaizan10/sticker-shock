@@ -1,12 +1,16 @@
+import Link from "next/link";
 import {
   count,
   getChecks,
-  getIssues,
   getMeta,
+  getQuarantine,
   getScorecard,
+  getServicesLite,
   label,
   pct,
 } from "@/lib/data";
+import ComplianceMatrix from "./compliance-matrix";
+import QuarantineDrill from "./quarantine-drill";
 
 export const metadata = { title: "Data quality: Sticker Shock" };
 
@@ -23,42 +27,11 @@ export default function QualityPage() {
   const cards = getScorecard().sort((a, b) =>
     a.hospital_name.localeCompare(b.hospital_name),
   );
-  const issues = getIssues();
   const checks = getChecks();
-
-  const issueTotals = new Map<
-    string,
-    { severity: string; lines: number; hospitals: Set<string> }
-  >();
-  for (const i of issues) {
-    const cur = issueTotals.get(i.issue_code) ?? {
-      severity: i.severity,
-      lines: 0,
-      hospitals: new Set<string>(),
-    };
-    cur.lines += i.rate_lines_affected;
-    cur.hospitals.add(i.hospital_id);
-    issueTotals.set(i.issue_code, cur);
-  }
-  const issueRows = [...issueTotals.entries()].sort((a, b) =>
-    a[1].severity === b[1].severity
-      ? b[1].lines - a[1].lines
-      : a[1].severity === "blocking"
-        ? -1
-        : 1,
-  );
-
-  const checkNames = [...new Set(checks.map((c) => c.check_name))];
-  const checkRows = checkNames
-    .map((name) => {
-      const rows = checks.filter((c) => c.check_name === name);
-      const failing = rows.filter((c) => !c.passed).map((c) => c.hospital_name);
-      return { name, total: rows.length, failing };
-    })
-    .sort(
-      (a, b) =>
-        b.failing.length - a.failing.length || a.name.localeCompare(b.name),
-    );
+  const q = getQuarantine();
+  const hospitalNames = Object.fromEntries(cards.map((c) => [c.hospital_id, c.hospital_name]));
+  const serviceNames = Object.fromEntries(getServicesLite().map((s) => [s.id, { label: s.label, codes: s.codes, slug: s.slug }]));
+  const ruleHits = q.by_service.filter((r) => r[2] === "blocking").reduce((n, r) => n + r[4], 0);
 
   const status = meta.tests.tests_by_status ?? {};
 
@@ -103,8 +76,41 @@ export default function QualityPage() {
         </div>
       </div>
 
-      <section>
-        <h2>Per hospital</h2>
+      <section id="quarantine">
+        <h2>Quarantined and flagged lines</h2>
+        <p className="small muted">
+          {count(t.rate_lines_quarantined)} distinct lines were quarantined by blocking rules, but the rules fired{" "}
+          {count(ruleHits)} times, because one line can break several. Pick a rule, then a hospital, to see which services
+          it hit and the lines as the file published them.
+        </p>
+        <QuarantineDrill
+          byService={q.by_service}
+          combos={q.blocking_combos}
+          sampleCols={q.sample_cols}
+          samples={q.samples}
+          hospitals={hospitalNames}
+          services={serviceNames}
+        />
+      </section>
+
+      <section id="checks">
+        <h2>File header checks</h2>
+        <p className="small muted">
+          17 checks per parsed file: required header elements, the CMS file naming convention, date format and plausibility,
+          template version and row integrity. Two files are dated 2026-12-31, after my run date.
+        </p>
+        <ComplianceMatrix checks={checks} />
+        <p className="small muted">
+          Last dbt build: {meta.tests.generated_at?.slice(0, 19).replace("T", " ")} UTC, dbt {meta.tests.dbt_version}. Test
+          status counts:{" "}
+          {Object.entries(status)
+            .map(([k, v]) => `${k} ${v}`)
+            .join(", ")}
+          .
+        </p>
+      </section>
+      <section id="ledger">
+        <h2>Per hospital, from file to table</h2>
         <p className="small muted">
           Records are rows of a CSV file or items of a JSON file. Lines are one
           payer and plan rate for a CMS shoppable service. &ldquo;No
@@ -132,7 +138,7 @@ export default function QualityPage() {
               {cards.map((c) => (
                 <tr key={c.hospital_id}>
                   <td>
-                    {c.hospital_name}
+                    <Link href={`/hospitals/${c.hospital_id}`}>{c.hospital_name}</Link>
                     <span className="sub">{c.system_name ?? c.state}</span>
                   </td>
                   <td
@@ -192,86 +198,6 @@ export default function QualityPage() {
         </div>
       </section>
 
-      <section>
-        <h2>Rules that caught something</h2>
-        <p className="small muted">
-          Blocking rules keep a line out of the price table. Warnings are
-          counted and the line stays.
-        </p>
-        <div className="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Rule</th>
-                <th>Severity</th>
-                <th className="r">Rate lines</th>
-                <th className="r">Hospitals</th>
-              </tr>
-            </thead>
-            <tbody>
-              {issueRows.map(([code, v]) => (
-                <tr key={code}>
-                  <td>{label(code)}</td>
-                  <td
-                    className={v.severity === "blocking" ? "fail" : undefined}
-                  >
-                    {v.severity}
-                  </td>
-                  <td className="r num">{count(v.lines)}</td>
-                  <td className="r num">{v.hospitals.size}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section>
-        <h2>File header checks</h2>
-        <p className="small muted">
-          One check per required header element or file convention, on each
-          parsed file.
-        </p>
-        <div className="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Check</th>
-                <th className="r">Files failing</th>
-                <th>Which</th>
-              </tr>
-            </thead>
-            <tbody>
-              {checkRows.filter((r) => r.failing.length > 0).map((r) => (
-                <tr key={r.name}>
-                  <td>{label(r.name)}</td>
-                  <td className={`r num${r.failing.length ? " fail" : ""}`}>
-                    {r.failing.length} / {r.total}
-                  </td>
-                  <td className="small">{r.failing.join(", ")}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="small">
-          Passed by every parsed file:{" "}
-          {checkRows
-            .filter((r) => r.failing.length === 0)
-            .map((r) => label(r.name))
-            .join(", ")}
-          .
-        </p>
-        <p className="small muted">
-          Last dbt build:{" "}
-          {meta.tests.generated_at?.slice(0, 19).replace("T", " ")} UTC, dbt{" "}
-          {meta.tests.dbt_version}. Test status counts:{" "}
-          {Object.entries(status)
-            .map(([k, v]) => `${k} ${v}`)
-            .join(", ")}
-          .
-        </p>
-      </section>
     </>
   );
 }

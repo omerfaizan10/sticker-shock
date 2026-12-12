@@ -27,6 +27,11 @@ export type Hospital = {
   mrf_last_updated_on: string | null;
   template_version: string | null;
   layout: string | null;
+  detected_format: string | null;
+  download_status: string | null;
+  mrf_http_status: number | null;
+  downloaded_bytes: number | null;
+  hospital_address_published: string | null;
 };
 
 export type HospitalServicePrice = {
@@ -144,25 +149,125 @@ export const getIssues = () => load<Issue[]>("issues");
 export const getChecks = () => load<Check[]>("compliance");
 export const getMeta = () => load<Meta>("meta");
 
-const usd0 = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
-const usd2 = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const int = new Intl.NumberFormat("en-US");
+export { money, count, pct, label } from "./format";
 
-export function money(v: number | null | undefined): string {
-  if (v === null || v === undefined) return "";
-  return v < 100 ? usd2.format(v) : usd0.format(v);
+/* ---------- views for the multi-page UI ---------- */
+
+import { serviceSlug, type HRow, type PRow, type ServiceLite, type HospitalLite, type Setting } from "./model";
+
+type ByServiceFile = {
+  service_id: number;
+  hospitals: [string, Setting, number, number, number, number, number, number | null, number | null][];
+  payers: [string, Setting, string, number, number, number, number, number][];
+};
+
+export function getServiceData(serviceId: number): { hospitals: HRow[]; payers: PRow[] } {
+  const raw = JSON.parse(
+    readFileSync(path.join(DATA_DIR, "by_service", `${serviceId}.json`), "utf8"),
+  ) as ByServiceFile;
+  return {
+    hospitals: raw.hospitals.map(([hospital_id, setting, rate_count, payer_count, min, median, max, gross, cash]) => ({
+      hospital_id, setting, rate_count, payer_count, min, median, max, gross, cash,
+    })),
+    payers: raw.payers.map(([hospital_id, setting, family, rate_count, plan_count, min, median, max]) => ({
+      hospital_id, setting, family, rate_count, plan_count, min, median, max,
+    })),
+  };
 }
 
-export function count(v: number | null | undefined): string {
-  if (v === null || v === undefined) return "";
-  return int.format(v);
+export function getServicesLite(): ServiceLite[] {
+  return getServices().map((s) => ({
+    id: s.service_id,
+    slug: serviceSlug(s.codes),
+    label: s.short_label,
+    codes: s.codes,
+    codeType: s.code_type,
+    category: s.category,
+  }));
 }
 
-export function pct(v: number | null | undefined, digits = 1): string {
-  if (v === null || v === undefined) return "";
-  return `${v.toFixed(digits)}%`;
+export function serviceBySlug(slug: string): ServiceLite | undefined {
+  return getServicesLite().find((s) => s.slug === slug);
 }
 
-export function label(code: string): string {
-  return code.replaceAll("_", " ");
+export type Geo = {
+  origin: { label: string; lat: number; lon: number; address: string };
+  hospitals: {
+    hospital_id: string;
+    lat: number;
+    lon: number;
+    miles_from_newark: number;
+    address_published: string | null;
+    address_matched: string | null;
+  }[];
+};
+export const getGeo = () => load<Geo>("geo");
+
+/** Town from the geocoder's matched address (Census or Nominatim format). */
+function townOf(matched: string | null): string | null {
+  if (!matched) return null;
+  const parts = matched.split(",").map((p) => p.trim());
+  const county = parts.findIndex((p) => / County$/.test(p));
+  const raw = county > 0 ? parts[county - 1] : parts.length >= 3 ? parts[parts.length - 3] : null;
+  if (!raw) return null;
+  return raw.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
 }
+
+export function getHospitalsLite(): HospitalLite[] {
+  const geo = new Map(getGeo().hospitals.map((g) => [g.hospital_id, g]));
+  return getHospitals()
+    .map((h) => {
+      const g = geo.get(h.hospital_id);
+      return {
+        id: h.hospital_id,
+        name: h.hospital_name,
+        state: h.state,
+        town: townOf(g?.address_matched ?? null),
+        lat: g?.lat ?? null,
+        lon: g?.lon ?? null,
+        milesFromNewark: h.miles_from_newark,
+        fileDate: h.mrf_last_updated_on,
+      };
+    })
+    .sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export type Quarantine = {
+  by_service: [string, string, "blocking" | "warning", number, number][];
+  distinct_lines: [string, "blocking" | "warning", number][];
+  blocking_combos: [string, string, number][];
+  sample_cols: string[];
+  samples: (string | null)[][];
+};
+export const getQuarantine = () => load<Quarantine>("quarantine");
+
+export type LineageNode = {
+  id: string;
+  name: string;
+  type: string;
+  layer: string;
+  materialized: string | null;
+  description: string;
+  depends_on: string[];
+  rows: number | null;
+  tests: number;
+  tests_by_kind: Record<string, number>;
+};
+export type Lineage = {
+  dbt_version: string;
+  tests_total: number;
+  tests_by_kind: Record<string, number>;
+  singular_tests: { name: string; refs: string[] }[];
+  nodes: LineageNode[];
+};
+export const getLineage = () => load<Lineage>("lineage");
+
+export type Parity = {
+  snowflake_build_at: string;
+  snowflake_dbt_version: string;
+  snowflake_tests_by_status: Record<string, number>;
+  snowflake_nodes_by_type: Record<string, number>;
+  tables: { table: string; duckdb_rows: number; snowflake_rows: number | null }[];
+  duckdb_sums: { negotiated_dollar: number; negotiated_percentage: number; gross_charge: number };
+};
+export const getParity = () => load<Parity>("parity");

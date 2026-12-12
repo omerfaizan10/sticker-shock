@@ -1,257 +1,245 @@
+import Link from "next/link";
 import {
   count,
-  getHospitalServicePrices,
-  getPayerServicePrices,
-  getServices,
+  getHospitalsLite,
+  getMeta,
+  getServiceData,
+  getServicesLite,
   getSpread,
   money,
-  type HospitalServicePrice,
 } from "@/lib/data";
+import { logTicks, moneyShort } from "@/lib/format";
+import { pickPerHospital } from "@/lib/model";
+import ServicePicker from "./components/service-picker";
 
-type Search = Promise<{ [k: string]: string | string[] | undefined }>;
+const KNEE = 33; // CPT 73721
 
-const DEFAULT_SERVICE = 33; // CPT 73721, MRI of a lower-extremity joint
+const PAGES = [
+  {
+    href: "/compare/73721",
+    title: "Compare a procedure",
+    text: "Every hospital's rates for one service, filtered by insurer, setting and distance.",
+  },
+  {
+    href: "/map",
+    title: "Map",
+    text: "The hospitals placed by their published addresses, shaded by the price of the service you pick.",
+  },
+  {
+    href: "/payers/73721",
+    title: "By insurer",
+    text: "How one insurer's negotiated rate for the same code moves from hospital to hospital.",
+  },
+  {
+    href: "/hospitals",
+    title: "Hospitals",
+    text: "One page per hospital: its file, the checks it passed and its prices against the region.",
+  },
+  {
+    href: "/quality",
+    title: "Data quality",
+    text: "Every quarantined line by rule, hospital and service, and the header checks for each file.",
+  },
+  {
+    href: "/method",
+    title: "Method",
+    text: "The dbt lineage, the tests, and the DuckDB and Snowflake builds side by side.",
+  },
+];
 
-function one(v: string | string[] | undefined): string | undefined {
-  return Array.isArray(v) ? v[0] : v;
-}
-
-export default async function ComparePage({
-  searchParams,
-}: {
-  searchParams: Search;
-}) {
-  const sp = await searchParams;
-  const services = getServices();
-  const serviceId = Number(one(sp.service)) || DEFAULT_SERVICE;
-  const service =
-    services.find((s) => s.service_id === serviceId) ?? services[0];
-  const sort = one(sp.sort) === "distance" ? "distance" : "price";
-
-  // CPT services are priced in outpatient (or "both"); DRGs are inpatient stays.
-  const wanted =
-    service.code_type === "MS-DRG"
-      ? ["inpatient", "both"]
-      : ["outpatient", "both"];
-  const rows = getHospitalServicePrices().filter(
-    (r) => r.service_id === service.service_id && wanted.includes(r.setting),
-  );
-  // one row per hospital: the setting with more rates, ties to the first
-  // setting alphabetically (same rule as mart_service_spread)
-  const byHospital = new Map<string, HospitalServicePrice>();
-  for (const r of rows) {
-    const cur = byHospital.get(r.hospital_id);
-    if (
-      !cur ||
-      r.rate_count > cur.rate_count ||
-      (r.rate_count === cur.rate_count && r.setting < cur.setting)
-    )
-      byHospital.set(r.hospital_id, r);
-  }
-  const list = [...byHospital.values()].sort((a, b) =>
-    sort === "distance"
-      ? (a.miles_from_newark ?? 999) - (b.miles_from_newark ?? 999)
-      : a.median_negotiated - b.median_negotiated,
-  );
-  const payers = getPayerServicePrices().filter(
-    (p) => p.service_id === service.service_id,
-  );
-  const spread = getSpread().find((s) => s.service_id === service.service_id);
-
-  const lo = Math.min(...list.map((r) => r.min_negotiated));
-  const hi = Math.max(...list.map((r) => r.max_negotiated));
-  // log scale: negotiated rates for one service often span two orders of magnitude
+export default function Home() {
+  const meta = getMeta();
+  const t = meta.totals;
+  const services = getServicesLite();
+  const knee = services.find((s) => s.id === KNEE)!;
+  const spread = getSpread().find((s) => s.service_id === KNEE)!;
+  const names = new Map(getHospitalsLite().map((h) => [h.id, h.name]));
+  const picked = [
+    ...pickPerHospital(getServiceData(KNEE).hospitals, knee.codeType).values(),
+  ].sort((a, b) => a.median - b.median);
+  const lo = picked[0];
+  const hi = picked[picked.length - 1];
+  const vmin = Math.min(...picked.map((r) => r.median)) * 0.8;
+  const vmax = Math.max(...picked.map((r) => r.median)) * 1.25;
   const pos = (v: number) =>
-    list.length && hi > lo
-      ? (100 * (Math.log(v) - Math.log(lo))) / (Math.log(hi) - Math.log(lo))
-      : 0;
-  const maxMedian = Math.max(...list.map((r) => r.median_negotiated));
-
-  const categories = [...new Set(services.map((s) => s.category))];
+    (100 * (Math.log(v) - Math.log(vmin))) / (Math.log(vmax) - Math.log(vmin));
+  const ticks = logTicks(vmin, vmax);
+  const englewood = picked.find((r) => r.hospital_id === "englewood_hospital");
 
   return (
     <>
       <div className="head">
         <p className="kicker">
-          {service.code_type} {service.codes}
+          Hospital price transparency, northern New Jersey and New York City
         </p>
-        <h1>{service.short_label}</h1>
+        <h1>What does a knee MRI cost near Newark?</h1>
         <p className="lede">
-          Negotiated rates published by {list.length} hospitals near Newark for{" "}
-          <span className="muted">&ldquo;{service.cms_description}&rdquo;</span>
-          . Each row is one hospital; the line runs from its lowest to its
-          highest payer rate, the tick is the median.
+          Since 2021, US hospitals have had to publish every rate they negotiate
+          with every insurer. I downloaded{" "}
+          {(t.bytes_downloaded / 1e9).toFixed(2)} GB of those files from{" "}
+          {t.hospitals_selected} hospitals, turned them into one tested price
+          table with dbt, and kept count of every line I dropped. This site is
+          what came out.
         </p>
       </div>
 
-      <form className="picker" method="get">
-        <label>
-          Service
-          <select name="service" defaultValue={String(service.service_id)}>
-            {categories.map((c) => (
-              <optgroup key={c} label={c}>
-                {services
-                  .filter((s) => s.category === c)
-                  .map((s) => (
-                    <option key={s.service_id} value={s.service_id}>
-                      {s.short_label} ({s.codes})
-                    </option>
-                  ))}
-              </optgroup>
-            ))}
-          </select>
-        </label>
-        <label>
-          Order
-          <select name="sort" defaultValue={sort}>
-            <option value="price">Median rate, low to high</option>
-            <option value="distance">Distance from Newark</option>
-          </select>
-        </label>
-        <button type="submit">Show</button>
-      </form>
-
-      {spread && spread.hospitals_with_rates > 0 && (
-        <div className="figures">
-          <div className="figure">
-            <div className="v">{money(spread.lowest_hospital_median)}</div>
-            <div className="k">lowest hospital median</div>
-          </div>
-          <div className="figure">
-            <div className="v">{money(spread.median_of_hospital_medians)}</div>
-            <div className="k">median across hospitals</div>
-          </div>
-          <div className="figure">
-            <div className="v">{money(spread.highest_hospital_median)}</div>
-            <div className="k">highest hospital median</div>
-          </div>
-          <div className="figure">
-            <div className="v">
-              {spread.p75_to_p25_ratio
-                ? `${spread.p75_to_p25_ratio.toFixed(1)}x`
-                : ""}
-            </div>
-            <div className="k">upper to lower quartile hospital</div>
-          </div>
+      <section className="answer">
+        <div className="answer-text">
+          <p className="kicker">
+            {knee.label}, CPT {knee.codes}
+          </p>
+          <p className="answer-big">
+            <span className="num">{money(spread.p25_hospital_median)}</span> to{" "}
+            <span className="num">{money(spread.p75_hospital_median)}</span>
+          </p>
+          <p>
+            for the middle half of the {spread.hospitals_with_rates} hospitals,
+            taking each hospital&rsquo;s median rate across its insurers. The
+            full range runs from {money(lo.median)} at{" "}
+            {names.get(lo.hospital_id)} to {money(hi.median)} at{" "}
+            {names.get(hi.hospital_id)}.
+            {englewood && (
+              <>
+                {" "}
+                Inside one hospital the spread is wider still: Englewood&rsquo;s
+                insurer rates run from {money(englewood.min)} to{" "}
+                {money(englewood.max)}. Which insurer you have matters more than
+                which hospital you pick.
+              </>
+            )}
+          </p>
+          <p>
+            <Link href="/compare/73721">
+              See every hospital and insurer for this scan
+            </Link>
+          </p>
         </div>
-      )}
+        <figure className="answer-chart">
+          <div
+            className="onestrip"
+            role="img"
+            aria-label={`Hospital medians for ${knee.label}, from ${money(lo.median)} to ${money(hi.median)}; the middle half runs from ${money(spread.p25_hospital_median)} to ${money(spread.p75_hospital_median)}.`}
+          >
+            <span
+              className="iqr"
+              style={{
+                left: `${pos(spread.p25_hospital_median!)}%`,
+                width: `${pos(spread.p75_hospital_median!) - pos(spread.p25_hospital_median!)}%`,
+              }}
+            />
+            {ticks.map((v) => (
+              <span key={v} className="grid" style={{ left: `${pos(v)}%` }} />
+            ))}
+            {picked.map((r) => (
+              <span
+                key={r.hospital_id}
+                className={`hosp${r === hi ? " hi" : ""}`}
+                style={{ left: `${pos(r.median)}%` }}
+                title={`${names.get(r.hospital_id)}: ${money(r.median)}`}
+              />
+            ))}
+            <span
+              className="ref"
+              style={{ left: `${pos(spread.median_of_hospital_medians!)}%` }}
+            />
+          </div>
+          <div className="onestrip-axis" aria-hidden="true">
+            {ticks.map((v) => (
+              <span key={v} style={{ left: `${pos(v)}%` }}>
+                {moneyShort(v)}
+              </span>
+            ))}
+          </div>
+          <figcaption className="small muted">
+            One tick per hospital at its median negotiated rate, on a log scale.
+            The shaded band is the middle half; the long tick is the median
+            across hospitals, {money(spread.median_of_hospital_medians)}.
+          </figcaption>
+        </figure>
+      </section>
 
       <section>
-        {list.length === 0 ? (
-          <p>
-            No hospital in this set published a clean dollar rate for this
-            service.
-          </p>
-        ) : (
-          <div className="table-scroll">
-            <table className="stack">
-              <thead>
-                <tr>
-                  <th>Hospital</th>
-                  <th className="r">Miles</th>
-                  <th className="r">Payers</th>
-                  <th className="r">Lowest</th>
-                  <th className="r">Median</th>
-                  <th className="r">Highest</th>
-                  <th className="r">Cash</th>
-                  <th style={{ width: "24%" }}>
-                    <div className="axis">
-                      <span>{money(lo)}</span>
-                      <span>{money(hi)}</span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {list.map((r) => {
-                  const fam = payers
-                    .filter(
-                      (p) =>
-                        p.hospital_id === r.hospital_id &&
-                        p.setting === r.setting,
-                    )
-                    .sort((a, b) => a.median_negotiated - b.median_negotiated);
-                  return (
-                    <tr
-                      key={r.hospital_id}
-                      className={
-                        r.median_negotiated === maxMedian ? "hi" : undefined
-                      }
-                    >
-                      <td className="first">
-                        <details>
-                          <summary>
-                            {r.hospital_name}
-                            <span className="hint">by payer</span>
-                          </summary>
-                          <table className="payers">
-                            <tbody>
-                              {fam.map((p) => (
-                                <tr key={p.payer_family}>
-                                  <td>{p.payer_family}</td>
-                                  <td className="r num">
-                                    {money(p.median_negotiated)}
-                                  </td>
-                                  <td className="r num muted">
-                                    {count(p.rate_count)} rates
-                                  </td>
-                                </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </details>
-                        <span className="sub">
-                          {r.state}, {r.setting} setting, file dated{" "}
-                          {r.mrf_last_updated_on ?? "unknown"}
-                        </span>
-                      </td>
-                      <td className="r num" data-label="Miles">
-                        {r.miles_from_newark ?? ""}
-                      </td>
-                      <td className="r num" data-label="Payers">
-                        {r.payer_count}
-                      </td>
-                      <td className="r num" data-label="Lowest">
-                        {money(r.min_negotiated)}
-                      </td>
-                      <td className="r num median" data-label="Median">
-                        {money(r.median_negotiated)}
-                      </td>
-                      <td className="r num" data-label="Highest">
-                        {money(r.max_negotiated)}
-                      </td>
-                      <td className="r num" data-label="Cash">
-                        {money(r.median_cash_price)}
-                      </td>
-                      <td className="strip-cell" aria-hidden="true">
-                        <div className="strip">
-                          <div
-                            className="line"
-                            style={{
-                              left: `${pos(r.min_negotiated)}%`,
-                              width: `${Math.max(pos(r.max_negotiated) - pos(r.min_negotiated), 0.5)}%`,
-                            }}
-                          />
-                          <div
-                            className="tick"
-                            style={{
-                              left: `calc(${pos(r.median_negotiated)}% - 1px)`,
-                            }}
-                          />
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        )}
+        <h2>Look up any of the 70 shoppable services</h2>
         <p className="small muted">
-          The strip uses a log scale so a $40 rate and a $4,000 rate both stay
-          readable. The highest median is marked in red. Cash is the
-          hospital&rsquo;s published discounted cash price where it gave one.
+          CMS names 70 services every hospital must price. Search by name or by
+          CPT or DRG code.
         </p>
+        <div className="search-wide">
+          <ServicePicker
+            services={services}
+            hrefBase="/compare"
+            labelText="Service"
+          />
+        </div>
+      </section>
+
+      <div className="figures">
+        <div className="figure">
+          <div className="v">{t.hospitals_in_mart}</div>
+          <div className="k">
+            hospitals in the price table, of {t.hospitals_selected} selected
+          </div>
+        </div>
+        <div className="figure">
+          <div className="v">{count(t.records_read)}</div>
+          <div className="k">records read from the files</div>
+        </div>
+        <div className="figure">
+          <div className="v">{count(t.rate_lines_in_mart)}</div>
+          <div className="k">negotiated dollar rates in the table</div>
+        </div>
+        <div className="figure">
+          <div className="v">{count(t.rate_lines_quarantined)}</div>
+          <div className="k">rate lines quarantined, each one counted</div>
+        </div>
+      </div>
+
+      <section>
+        <h2>Ways in</h2>
+        <ol className="index-list">
+          {PAGES.map((p, i) => (
+            <li key={p.href}>
+              <span className="num index-n">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <Link href={p.href} className="index-title">
+                {p.title}
+              </Link>
+              <span className="index-text">{p.text}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section>
+        <h2>What I would not claim from this</h2>
+        <ul className="claims">
+          <li>
+            <strong>
+              These are negotiated rates, not what a patient pays.
+            </strong>{" "}
+            Deductibles and coinsurance sit on top.
+          </li>
+          <li>
+            <strong>Setting changes the price.</strong> Some hospitals publish
+            73721 under the setting &ldquo;both&rdquo; at far lower rates than
+            their outpatient rows, Maimonides at $63 against $348 among them.
+            That may be a professional fee only, but I have not verified it.
+            Each hospital is compared in the setting where it publishes more
+            rates.
+          </li>
+          <li>
+            <strong>Comparison is per code and per insurer family.</strong> A
+            plan name like &ldquo;Aetna PPO&rdquo; is not comparable across
+            hospitals, so I group payers into families with pattern rules and
+            compare at that level.
+          </li>
+          <li>
+            <strong>One hospital is missing.</strong> Mount Sinai Hospital
+            answered HTTP 403 to my identified downloader, and I did not work
+            around it.
+          </li>
+        </ul>
       </section>
     </>
   );

@@ -91,6 +91,8 @@ def run() -> None:
         (WEB_DATA / f"{name}.json").write_text(json.dumps(rows, indent=0))
     (WEB_DATA / "meta.json").write_text(json.dumps(meta, indent=1))
     write_report(con, data, meta)
+    from . import web_export
+    web_export.run()
     print(f"wrote {len(data)} JSON files to {WEB_DATA} and {REPORT}")
 
 

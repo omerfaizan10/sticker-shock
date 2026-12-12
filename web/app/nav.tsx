@@ -3,10 +3,20 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS = [
-  { href: "/", label: "Compare prices" },
+  { href: "/", label: "Overview" },
+  { href: "/compare/73721", label: "Compare", base: "/compare" },
+  { href: "/map", label: "Map" },
+  { href: "/payers/73721", label: "By insurer", base: "/payers" },
+  { href: "/hospitals", label: "Hospitals" },
   { href: "/quality", label: "Data quality" },
   { href: "/method", label: "Method" },
 ];
+
+function isCurrent(path: string, l: { href: string; base?: string }) {
+  if (l.href === "/") return path === "/";
+  const base = l.base ?? l.href;
+  return path === base || path.startsWith(`${base}/`);
+}
 
 export default function Nav() {
   const path = usePathname();
@@ -22,12 +32,12 @@ export default function Nav() {
         </Link>
         <nav className="nav-links" aria-label="Main">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>
+            <Link key={l.href} href={l.href} aria-current={isCurrent(path, l) ? "page" : undefined}>
               {l.label}
             </Link>
           ))}
         </nav>
-        <span className="nav-meta">CMS hospital price files, northern NJ and NYC</span>
+        <span className="nav-meta">27 hospital price files</span>
       </div>
     </header>
   );

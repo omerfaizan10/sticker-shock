@@ -119,11 +119,17 @@ cms-hpt.txt  ->  download  ->  land (stream parse)  ->  bronze (NDJSON.gz)
 
 ### Web (`web/`)
 
-Next.js on port 3107, reading the JSON that `make report` exports. It has three pages:
+Next.js on port 3107, reading the JSON that `make report` exports to `web/data`. Every page is prerendered at build time, and the per-service data is split into one small file per service (`web/data/by_service/`), so a page only carries the service it shows.
 
-- **Compare prices:** pick a service and see one row per hospital, with a price strip on a shared log scale and a payer-family breakdown.
-- **Data quality:** the per-hospital scorecard and the rules that caught something.
-- **Method notes.**
+- **Overview:** the knee MRI answer, a search over all 70 services, and the caveats.
+- **Compare a procedure** (`/compare/<code>`): one row per hospital with the price strip on a log scale. Filter by insurer family, setting and distance (from Newark City Hall, any hospital, or the browser's own location, which never leaves the device); sort; open a row for the insurer breakdown, gross charge and cash price.
+- **Map:** hospitals placed from their geocoded addresses with rings at 5 to 20 miles, shaded by the median rate for the chosen service.
+- **By insurer** (`/payers/<code>`): a hospitals by insurer-family matrix shaded against the regional median, and one family's rates lined up across hospitals.
+- **Hospitals** (`/hospitals/<id>`): each hospital's file, format, header checks, the count from records to price table, and its median for every service against the regional median.
+- **Data quality:** quarantined lines drilled down by rule, hospital and service with sample lines as published, the header-check matrix, and the per-hospital ledger.
+- **Method:** the dbt lineage as a clickable diagram with row and test counts, and the DuckDB and Snowflake row counts side by side.
+
+`python -m stickershock web-export` writes the extra view files (per-service prices, geo, quarantine samples, lineage from `dbt/target/manifest.json`, and the Snowflake row counts from `dbt/target_snowflake/run_results.json`); `make report` runs it too.
 
 ## Running it
 
